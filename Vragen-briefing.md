@@ -8,7 +8,7 @@ Hoe gaan jullie communiceren?
 - Hoe en wanneer kun je vragen stellen aan de opdrachtgever? Altijd en tussendoor? Wekelijks? Via de mail of online? 
 > Whatsapp is makkelijk. 
 - Maak alvast een afspraak voor de sprint review van sprint 2 (en zet de reviews van de aankomende sprints ook alvast in je project board)
-> N/A
+> 10-10-2024 10:00
 - Maak een kanaal aan in Teams met de coach en studenten die dezelfde opdracht hebben
 > Gedaan
 - Hoe sturen jullie vanmiddag de debriefing op? Per mail?

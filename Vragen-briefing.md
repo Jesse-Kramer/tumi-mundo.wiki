@@ -6,24 +6,31 @@ In een debriefing komen deze onderdelen aan bod:
  
 Hoe gaan jullie communiceren? 
 - Hoe en wanneer kun je vragen stellen aan de opdrachtgever? Altijd en tussendoor? Wekelijks? Via de mail of online? 
+> Whatsapp is makkelijk. 
 - Maak alvast een afspraak voor de sprint review van sprint 2 (en zet de reviews van de aankomende sprints ook alvast in je project board)
+> N/A
 - Maak een kanaal aan in Teams met de coach en studenten die dezelfde opdracht hebben
+> Gedaan
 - Hoe sturen jullie vanmiddag de debriefing op? Per mail?
+> Whatsapp of e-mail.
  
   
 #### 2. Achtergrondinformatie
  
 Wie is de opdrachtgever? 
 - Welke diensten worden aangeboden?
+> Afspeellijst, testen erbij en uiteindelijk dataoverzicht voor onderzoekers. Ook een taalbuddy die met AI gemaakt moet worden. 
 - Wat zijn de unique selling points van het bedrijf?
+> 
 - Zijn er belangrijke mijlpalen of gebeurtenissen?
-- …
+> Veel onderzoek naar AI.
  
 #### 3. Opdrachtomschrijving
  
 Omschrijf kort en bondig het probleem en vertaal dit in een uitdaging.
  
 [Bedrijfsnaam] wil [een oplossing] om [het probleem] te voorkomen.
+Tumi Mundo wil een site waarbij 
  
 #### 4. Aanleiding
  
@@ -32,7 +39,8 @@ Wat is de reden dat de opdracht wordt ingediend en waarom op dit moment.
 _Dit geeft antwoord op de vraag: Waarom doen we dit?_
  
 #### 5. Doelstelling
- 
+
+-  
 Elk bedrijf hanteert doelstellingen. 
 Afhankelijk van de grootte van het bedrijf kan het gaan om een doelstelling van het bedrijf, de afdeling of een persoonlijke doelstelling van jouw contactpersoon.
  

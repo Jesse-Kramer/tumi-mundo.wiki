@@ -21,7 +21,7 @@ Tips:
 
 Tops:
 - Nette en goede communicatie.
-- Snel gewerkt ook al kan het af en toe iets netter.
+- Effectief gewerkt!
 
 ### Lemuel
 Tips:
